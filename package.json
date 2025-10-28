@@ -1,5 +1,5 @@
 {
-  "name": "@pinecone-database/mcp",
+  "name": "@iflow-mcp/pinecone-mcp",
   "version": "0.1.17",
   "type": "module",
   "main": "dist/index.js",
